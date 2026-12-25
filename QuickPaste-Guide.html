@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quick Paste - a guide in English and Malayalam</title>
+<style>
+  html { background: #ffffff; }
+  body {
+    margin: 0;
+    padding: 1.25rem 1rem 3rem;
+    background: #ffffff;
+    color: #141414;
+    font-family: "Segoe UI", "Nirmala UI", "Noto Sans Malayalam", "Manjari", Tahoma, sans-serif;
+    font-size: 1.15rem;
+    line-height: 1.8;
+  }
+  main { max-width: 46rem; margin: 0 auto; }
+  h1 { font-size: 2rem; line-height: 1.35; margin: 0.5rem 0 0.25rem; }
+  h2 {
+    font-size: 1.6rem; line-height: 1.45;
+    margin: 3rem 0 0.5rem;
+    padding: 0.4rem 0 0.4rem;
+    border-top: 4px solid #0b4f9e;
+    border-bottom: 2px solid #cccccc;
+  }
+  h3 {
+    font-size: 1.4rem; line-height: 1.5;
+    margin: 2.25rem 0 0.5rem;
+    padding-bottom: 0.25rem;
+    border-bottom: 2px solid #cccccc;
+  }
+  p, li { max-width: 42rem; }
+  .lead { font-size: 1.2rem; }
+  ul, ol { padding-left: 1.4rem; }
+  li { margin: 0.4rem 0; }
+  a { color: #0b4f9e; }
+  a:focus, a:hover { outline: 3px solid #0b4f9e; outline-offset: 2px; }
+  .langbar { margin: 0 0 1rem; }
+  .langbar ul { list-style: none; padding: 0; margin: 0; }
+  .langbar li { display: inline-block; margin: 0 0.75rem 0.5rem 0; }
+  .langbar a {
+    display: inline-block;
+    padding: 0.5rem 1.1rem;
+    border: 2px solid #0b4f9e;
+    border-radius: 6px;
+    font-size: 1.2rem;
+    font-weight: 700;
+    text-decoration: none;
+  }
+  kbd {
+    font-family: inherit;
+    font-weight: 700;
+    background: #f0f0f0;
+    border: 1px solid #c8c8c8;
+    border-radius: 4px;
+    padding: 0.05rem 0.35rem;
+  }
+  code { font-family: Consolas, "Courier New", monospace; font-size: 0.95em; }
+  table { width: 100%; border-collapse: collapse; margin: 0.75rem 0 1rem; }
+  caption { text-align: left; font-weight: 700; padding: 0.25rem 0 0.5rem; }
+  th, td {
+    text-align: left; vertical-align: top;
+    padding: 0.5rem 0.6rem;
+    border-bottom: 1px solid #d5d5d5;
+  }
+  th { background: #f4f4f4; }
+  .note {
+    border-left: 6px solid #0b4f9e;
+    background: #f6f8fb;
+    padding: 0.6rem 0.9rem;
+    margin: 1rem 0;
+  }
+  .back { margin-top: 2rem; font-size: 1rem; }
+</style>
+</head>
+<body>
+<main>
+
+<nav class="langbar" aria-label="Choose a language">
+<ul>
+  <li><a href="#english">English</a></li>
+  <li><a href="#malayalam" lang="ml">മലയാളം</a></li>
+</ul>
+</nav>
+
+<h1 id="top">Quick Paste - a guide in English and <span lang="ml">മലയാളം</span></h1>
+<p class="lead">This page is in two languages. English comes first, then Malayalam. <span lang="ml">ഈ പേജ് രണ്ടു ഭാഷയിൽ ആണ്. ആദ്യം ഇംഗ്ലീഷ്, പിന്നെ മലയാളം.</span></p>
+
+<h2 id="english">English</h2>
+<h3 id="en-contents">Contents</h3>
+<ol>
+  <li><a href="#en-what">What it is</a></li>
+  <li><a href="#en-install">How to install it</a></li>
+  <li><a href="#en-first">Your first entry</a></li>
+  <li><a href="#en-keys">The keys</a></li>
+  <li><a href="#en-battery">The battery alarm, and how to stop it</a></li>
+  <li><a href="#en-reminders">Reminders</a></li>
+  <li><a href="#en-backup">Backup, and the password</a></li>
+  <li><a href="#en-speech">Speech, and how to turn it off</a></li>
+  <li><a href="#en-where">Where things are kept</a></li>
+  <li><a href="#en-updates">Updates</a></li>
+  <li><a href="#en-trouble">If something does not work</a></li>
+  <li><a href="#en-source">The source code</a></li>
+</ol>
+
+<section aria-labelledby="en-what">
+<h3 id="en-what">What it is</h3>
+<p>You save a name and either a piece of text or a file. Later you press one key, pick the name, and the text is pasted into whatever you were doing.</p>
+<p>It is not only for Aadhaar. It is for anything you need often. For example:</p>
+<ul>
+  <li>an Aadhaar card, a passport, a driving licence</li>
+  <li>an SSLC book, a degree certificate, a TC</li>
+  <li>a UPI ID, a bank account number</li>
+  <li>a photo, or your signature</li>
+  <li>an address, a phone number, or a paragraph you type again and again</li>
+</ul>
+<p>It also does a few other jobs:</p>
+<ul>
+  <li>a clipboard history, so you can paste something you copied earlier</li>
+  <li>a file finder, and a list of recent files</li>
+  <li>a timer that speaks, and a speaking calculator</li>
+  <li>a battery alarm that rings when the battery is full, and when it is low</li>
+  <li>reminders, and quick notes</li>
+</ul>
+<p>Nothing goes on the internet. There is no account and no server. Everything stays on the computer it is installed on.</p>
+<p>It works without a screen reader. If a screen reader is running, it speaks through it. The alarm rings with its own bell, so you hear it either way.</p>
+</section>
+
+<section aria-labelledby="en-install">
+<h3 id="en-install">How to install it</h3>
+<p>You were given one zip file. It holds six files. Do these three things, in this order.</p>
+<ol>
+  <li><strong>Download</strong> the zip file to the computer. If it is already in your Downloads folder, this part is done.</li>
+  <li><strong>Extract</strong> it. Right-click the zip file, choose <em>Extract All</em>, then choose <em>Extract</em>. A folder opens with the files inside it.</li>
+  <li>Open that folder and <strong>double-click Install-QuickPaste.cmd</strong>. That is the only file you need to double-click.</li>
+</ol>
+<p>A box then says Quick Paste is installed. Press <kbd>Enter</kbd> to close it.</p>
+<p>If Windows shows a blue box saying <em>Windows protected your PC</em>, that is normal for a new program. Press <kbd>Tab</kbd> until <em>More info</em> is selected, press <kbd>Enter</kbd>, then press <kbd>Tab</kbd> until <em>Run anyway</em> is selected, and press <kbd>Enter</kbd>. You only do this once.</p>
+<p>Quick Paste copies itself into your own folder, starts itself, and from then on starts by itself every time Windows starts. You never have to open it again.</p>
+<p>If you want to install it again later, for example after getting a newer copy, double-click the same file again. It replaces the old copy and keeps your list.</p>
+<p class="note">Nothing else is installed. There is no driver, no service, and no change to Windows itself.</p>
+</section>
+
+<section aria-labelledby="en-first">
+<h3 id="en-first">Your first entry</h3>
+<ol>
+  <li>Press <kbd>Control</kbd> <kbd>Alt</kbd> <kbd>Space</kbd>. The Quick Paste window opens.</li>
+  <li>Press <kbd>Control</kbd> <kbd>Shift</kbd> <kbd>N</kbd>. A form opens for a new entry.</li>
+  <li>Type a name. For example: <em>Aadhaar number</em>.</li>
+  <li>Press <kbd>Tab</kbd> to Category and type one. For example: <em>ID cards</em>. You can leave it empty.</li>
+  <li>Choose <em>A text snippet</em> or <em>A file on this computer</em>.</li>
+  <li>If it is text, type it or paste it. If it is a file, press <kbd>Tab</kbd> to the path, press the Browse button, and pick the file.</li>
+  <li>Press <kbd>Tab</kbd> to Save and press <kbd>Enter</kbd>.</li>
+</ol>
+<p>Now open any other program, put the cursor where the text should go, press <kbd>Control</kbd> <kbd>Alt</kbd> <kbd>Space</kbd>, type a few letters of the name, and press <kbd>Enter</kbd>. The text is pasted there.</p>
+<p>A quicker way: copy something first, then press <kbd>Control</kbd> <kbd>Alt</kbd> <kbd>S</kbd> from any program. The form opens already filled in. Type a name and save.</p>
+</section>
+
+<section aria-labelledby="en-keys">
+<h3 id="en-keys">The keys</h3>
+<p>Every screen can be used with the keyboard alone, and also with a mouse. There is a menu bar at the top of the window, a row of buttons, and a line at the bottom that says where a paste will go.</p>
+<p>The menu, <kbd>Control</kbd> <kbd>Alt</kbd> <kbd>M</kbd>, holds everything. Each item starts with its own letter in brackets, for example <em>(N) New reminder</em>. Press that letter while the menu is open and the item runs straight away.</p>
+<p>There is a setting called <em>Letters in the list</em>, in the menu under Tools. It decides what a plain letter does while your list of entries is open:</p>
+<ul>
+  <li><em>Filter entries</em>, the default: a letter starts a filter, so you can type part of a name to find it.</li>
+  <li><em>Run menu commands</em>: a letter runs the menu command with that letter, and you start a filter with a slash, <kbd>/</kbd>.</li>
+</ul>
+
+<table>
+<caption>Every key, and what it does</caption>
+<thead>
+<tr><th scope="col">Key</th><th scope="col">What it does</th><th scope="col">Where</th></tr>
+</thead>
+<tbody>
+<tr><td><kbd>Control</kbd> <kbd>Alt</kbd> <kbd>Space</kbd></td><td>Open your entries</td><td>Anywhere</td></tr>
+<tr><td><kbd>Control</kbd> <kbd>Alt</kbd> <kbd>M</kbd></td><td>Open the menu of everything</td><td>Anywhere</td></tr>
+<tr><td><kbd>Control</kbd> <kbd>Alt</kbd> <kbd>V</kbd></td><td>Clipboard history</td><td>Anywhere</td></tr>
+<tr><td><kbd>Control</kbd> <kbd>Alt</kbd> <kbd>F</kbd></td><td>Find a file</td><td>Anywhere</td></tr>
+<tr><td><kbd>Control</kbd> <kbd>Alt</kbd> <kbd>R</kbd></td><td>Recent files</td><td>Anywhere</td></tr>
+<tr><td><kbd>Control</kbd> <kbd>Alt</kbd> <kbd>T</kbd></td><td>Timer</td><td>Anywhere</td></tr>
+<tr><td><kbd>Control</kbd> <kbd>Alt</kbd> <kbd>K</kbd></td><td>Calculator</td><td>Anywhere</td></tr>
+<tr><td><kbd>Control</kbd> <kbd>Alt</kbd> <kbd>S</kbd></td><td>Save what is on the clipboard as an entry</td><td>Anywhere</td></tr>
+<tr><td><kbd>Control</kbd> <kbd>Alt</kbd> <kbd>Q</kbd></td><td>Quick note</td><td>Anywhere</td></tr>
+<tr><td><kbd>Control</kbd> <kbd>Alt</kbd> <kbd>J</kbd></td><td>Collect copies; press again to join them into one</td><td>Anywhere</td></tr>
+<tr><td>A letter</td><td>Filter what is showing</td><td>In the list</td></tr>
+<tr><td><kbd>1</kbd> to <kbd>9</kbd></td><td>Jump into that category</td><td>In the list</td></tr>
+<tr><td><kbd>0</kbd></td><td>Back to all categories</td><td>In the list</td></tr>
+<tr><td><kbd>/</kbd></td><td>Start a filter, when letters run menu commands</td><td>In the list</td></tr>
+<tr><td><kbd>Up</kbd> <kbd>Down</kbd></td><td>Move through the list</td><td>In the list</td></tr>
+<tr><td><kbd>Enter</kbd></td><td>Do the thing: paste, open, choose, search</td><td>In the list</td></tr>
+<tr><td><kbd>Escape</kbd></td><td>Clear the filter, go back one step, then close</td><td>In the list</td></tr>
+<tr><td><kbd>F10</kbd></td><td>The menu</td><td>In the list</td></tr>
+<tr><td><kbd>F1</kbd></td><td>The list of keys</td><td>In the list</td></tr>
+<tr><td><kbd>F2</kbd></td><td>Your categories and their numbers</td><td>In the list</td></tr>
+<tr><td><kbd>F3</kbd></td><td>Read the selected entry in full</td><td>In the list</td></tr>
+<tr><td><kbd>F9</kbd></td><td>Save the clipboard as an entry</td><td>In the list</td></tr>
+<tr><td><kbd>Delete</kbd></td><td>Delete the selected entry, or a clipboard item, or a reminder</td><td>In the list</td></tr>
+<tr><td><kbd>Applications</kbd> key</td><td>Shortcut, clean-line paste, clipboard clearing, edit, delete</td><td>In the list</td></tr>
+<tr><td><kbd>Control</kbd> <kbd>1</kbd> to <kbd>9</kbd></td><td>Paste the entry that has that number</td><td>In the list</td></tr>
+<tr><td><kbd>Control</kbd> <kbd>O</kbd></td><td>Open the selected file</td><td>In the list</td></tr>
+<tr><td><kbd>Control</kbd> <kbd>P</kbd></td><td>Pin or unpin a clipboard history item</td><td>In the list</td></tr>
+<tr><td><kbd>Control</kbd> <kbd>L</kbd></td><td>Paste as one clean line</td><td>In the list</td></tr>
+<tr><td><kbd>Control</kbd> <kbd>Shift</kbd> <kbd>C</kbd></td><td>Copy the selected file path as text</td><td>In the list</td></tr>
+<tr><td><kbd>Control</kbd> <kbd>Shift</kbd> <kbd>N</kbd></td><td>New entry</td><td>In the list</td></tr>
+<tr><td><kbd>Control</kbd> <kbd>Shift</kbd> <kbd>E</kbd></td><td>Edit the entry</td><td>In the list</td></tr>
+<tr><td><kbd>Control</kbd> <kbd>Shift</kbd> <kbd>B</kbd></td><td>Back up</td><td>In the list</td></tr>
+<tr><td><kbd>Control</kbd> <kbd>Shift</kbd> <kbd>I</kbd></td><td>Import a backup</td><td>In the list</td></tr>
+<tr><td><kbd>Control</kbd> <kbd>Shift</kbd> <kbd>A</kbd></td><td>Start with Windows on or off</td><td>In the list</td></tr>
+<tr><td><kbd>Control</kbd> <kbd>Shift</kbd> <kbd>Q</kbd></td><td>Quit Quick Paste</td><td>In the list</td></tr>
+<tr><td>A letter in brackets</td><td>Run that item straight away</td><td>In the menu</td></tr>
+<tr><td><kbd>Up</kbd> <kbd>Down</kbd>, <kbd>Enter</kbd></td><td>Move to an item and run it</td><td>In the menu</td></tr>
+<tr><td><kbd>Escape</kbd></td><td>Back to your entries</td><td>In the menu</td></tr>
+</tbody>
+</table>
+
+<p>A file entry asks before it goes into a chat program or a web browser, every time, and the default answer is No. For other programs it asks the first time and remembers your Yes.</p>
+</section>
+
+<section aria-labelledby="en-battery">
+<h3 id="en-battery">The battery alarm, and how to stop it</h3>
+<p>When the battery is full and the charger is still plugged in, Quick Paste rings like a bell. It rings four times, waits, and rings again every few minutes until you unplug the charger.</p>
+<p>The same happens when the battery is low. That one stops when you plug the charger in.</p>
+<p>The ringing is a sound Quick Paste makes itself. You hear it with every screen reader off, with speech set to Off, and on a computer that has no screen reader at all.</p>
+<p>At the same time it says a sentence out loud, if a screen reader is running, and puts a small box on the screen. So it reaches you whether you are listening, looking, or neither.</p>
+<p><strong>To stop the ringing:</strong></p>
+<ul>
+  <li>Unplug the charger, for the full-battery alarm. Or plug it in, for the low-battery alarm. The ringing stops within a second.</li>
+  <li>If you want it quiet without touching the cable, open the menu with <kbd>Control</kbd> <kbd>Alt</kbd> <kbd>M</kbd>, choose <em>Battery alarm settings</em>, and clear the first box.</li>
+</ul>
+<p>Pressing OK on the box only closes the box. The ringing carries on until the charger moves, which is the point of it.</p>
+<p>The same screen sets the two percentages and how many minutes between rings.</p>
+</section>
+
+<section aria-labelledby="en-reminders">
+<h3 id="en-reminders">Reminders</h3>
+<p>In the menu, <em>New reminder</em> asks what to remind you of and when. It understands <em>3 pm</em>, <em>15:30</em>, or a plain number of minutes such as <em>20</em>.</p>
+<p>When the time comes, it rings, says the reminder, and puts a box on the screen.</p>
+<p><em>My reminders</em>, in the same menu, lists them, soonest first. Delete removes the one you are on, after asking.</p>
+<p class="note">Quick Paste has to be running for a reminder to ring. It starts with Windows, so normally it is running. If it was closed and you open it later, a reminder that was missed rings as soon as it starts. It is late, not lost.</p>
+</section>
+
+<section aria-labelledby="en-backup">
+<h3 id="en-backup">Backup, and the password</h3>
+<p>Your list is locked to your Windows account on this computer. That protects it, but it also means another computer cannot read it. A backup is how you move your list somewhere else.</p>
+<p>Press <kbd>Control</kbd> <kbd>Shift</kbd> <kbd>B</kbd> and choose one of three kinds:</p>
+<ul>
+  <li><strong>Names and paths only.</strong> Small. On another computer the files have to be put back at the same paths.</li>
+  <li><strong>Names, paths and copies of the files.</strong> Bigger, and it carries the documents themselves.</li>
+  <li><strong>Everything, locked with a password.</strong> The same as the second one, but the backup cannot be opened without the password you type.</li>
+</ul>
+<p>The first two are ordinary zip files. Anyone who has the file can open it, so keep it to yourself.</p>
+<p>For the third, Quick Paste asks for the password twice, inside its own small window. The password is never written down anywhere, not in a file and not in the backup. If you forget it, the backup cannot be opened. Nobody can recover it, so write the password somewhere safe.</p>
+<p><kbd>Control</kbd> <kbd>Shift</kbd> <kbd>I</kbd> brings a backup back, of any of the three kinds. It names out loud any entry whose file is not on this computer yet.</p>
+</section>
+
+<section aria-labelledby="en-speech">
+<h3 id="en-speech">Speech, and how to turn it off</h3>
+<p>Nothing here needs a screen reader. It speaks through your screen reader when one is running, which is how Malayalam is read in the right voice. The battery bell and the timer make their own sound.</p>
+<p>There are three settings, in the menu as <em>Speech</em>:</p>
+<ul>
+  <li><strong>Auto</strong>, the default. It speaks only through the screen reader, and only while one is running. With none running it says nothing at all, so a sighted person is never talked at.</li>
+  <li><strong>Always.</strong> It uses the screen reader when there is one, and Windows speech when there is not.</li>
+  <li><strong>Off.</strong> It never speaks. The bell and the timer still sound.</li>
+</ul>
+<p>Open the menu with <kbd>Control</kbd> <kbd>Alt</kbd> <kbd>M</kbd> and choose the item that starts with <em>Speech is</em>. Each press moves to the next setting and says the new one. The line at the bottom of the window shows which one is set.</p>
+</section>
+
+<section aria-labelledby="en-where">
+<h3 id="en-where">Where things are kept</h3>
+<ul>
+  <li>The program itself: <code>%LOCALAPPDATA%\QuickPaste</code></li>
+  <li>Your list: <code>%APPDATA%\QuickPaste\vault.dat</code></li>
+  <li>Your documents: wherever they already are. Quick Paste stores the path, and never moves or copies a file unless you make a backup that carries copies.</li>
+</ul>
+<p>The list is encrypted to your Windows account. Another program cannot read it as text, and another computer cannot open it.</p>
+<p>Nothing is sent anywhere. There is no internet connection, no account, and no server.</p>
+</section>
+
+<section aria-labelledby="en-updates">
+<h3 id="en-updates">Updates</h3>
+<p>There is no automatic update. Quick Paste never connects to the internet and downloads nothing.</p>
+<p>The menu has one item, <em>Check for updates</em>. It opens the update page in your own web browser, and it does that only when you press it. The program itself makes no request of any kind.</p>
+<p>The address it opens is shown in the About box, so you can see exactly where it goes.</p>
+</section>
+
+<section aria-labelledby="en-trouble">
+<h3 id="en-trouble">If something does not work</h3>
+<ul>
+  <li><strong>A key does nothing.</strong> Another program may already use that key. Quick Paste says so when it starts, and names the ones it could not get. Everything still works while its window is open.</li>
+  <li><strong>Nothing is pasted.</strong> Press <kbd>Control</kbd> <kbd>Alt</kbd> <kbd>Space</kbd> again and press <kbd>Enter</kbd> again. If the program you are pasting into runs as administrator, Windows blocks a paste from an ordinary program; that is Windows, not Quick Paste.</li>
+  <li><strong>A file will not attach.</strong> Press <kbd>Control</kbd> <kbd>O</kbd> to check the file is really there. If the list says the file is missing, press <kbd>Control</kbd> <kbd>Shift</kbd> <kbd>E</kbd> and point the entry at the file again.</li>
+  <li><strong>Windows says "Windows protected your PC".</strong> Press <kbd>Tab</kbd> to <em>More info</em>, press <kbd>Enter</kbd>, press <kbd>Tab</kbd> to <em>Run anyway</em>, press <kbd>Enter</kbd>. Once only.</li>
+  <li><strong>You want it gone.</strong> Press <kbd>Control</kbd> <kbd>Shift</kbd> <kbd>Q</kbd> to quit it. To remove it completely, delete the two folders named above, and remove the Quick Paste shortcut from the Startup folder.</li>
+</ul>
+</section>
+
+<section aria-labelledby="en-source">
+<h3 id="en-source">The source code</h3>
+<p>This is not a black box. The file <strong>QuickPaste.ps1</strong>, in the same folder as this guide, is the whole program, in plain text. Anyone who can read a little code can read all of it and see exactly what it does.</p>
+<p>There is a short page about it too: <a href="Source.html">Source.html</a>, in this same folder.</p>
+<p>It is written in Windows PowerShell, which is already part of Windows. That is why there is nothing else to download, and why it can be read rather than trusted.</p>
+</section>
+
+<p class="back"><a href="#top">Back to the top</a></p>
+
+<h2 id="malayalam" lang="ml">മലയാളം</h2>
+<h3 id="ml-contents" lang="ml">ഉള്ളടക്കം</h3>
+<ol lang="ml">
+  <li><a href="#ml-what">ഇത് എന്താണ്</a></li>
+  <li><a href="#ml-install">ഇൻസ്റ്റാൾ ചെയ്യുന്ന വിധം</a></li>
+  <li><a href="#ml-first">ആദ്യത്തെ entry</a></li>
+  <li><a href="#ml-keys">കീകൾ</a></li>
+  <li><a href="#ml-battery">battery alarm, അത് എങ്ങനെ നിർത്താം</a></li>
+  <li><a href="#ml-reminders">reminders</a></li>
+  <li><a href="#ml-backup">backup-ഉം password-ഉം</a></li>
+  <li><a href="#ml-speech">speech, അത് എങ്ങനെ off ചെയ്യാം</a></li>
+  <li><a href="#ml-where">ഫയലുകൾ എവിടെ സൂക്ഷിക്കുന്നു</a></li>
+  <li><a href="#ml-updates" lang="ml">അപ്ഡേറ്റുകൾ</a></li>
+  <li><a href="#ml-trouble">എന്തെങ്കിലും ശരിയാകുന്നില്ലെങ്കിൽ</a></li>
+  <li><a href="#ml-source">source code</a></li>
+</ol>
+
+<section aria-labelledby="ml-what" lang="ml">
+<h3 id="ml-what">ഇത് എന്താണ്</h3>
+<p>ഒരു പേരും, ഒരു കഷണം text-ഉം അല്ലെങ്കിൽ ഒരു file-ഉം, ഇത് രണ്ടും കൂടി സേവ് ചെയ്യുന്നു. പിന്നീട് ഒരു കീ അമർത്തി പേര് തിരഞ്ഞെടുത്താൽ, നിങ്ങൾ ജോലി ചെയ്യുന്നിടത്ത് അത് paste ആകും.</p>
+<p>Aadhaar മാത്രമല്ല. പലപ്പോഴും ആവശ്യം വരുന്ന ഏതും ഇതിൽ വെക്കാം. ഉദാഹരണത്തിന്:</p>
+<ul>
+  <li>Aadhaar card, passport, driving licence</li>
+  <li>SSLC book, degree certificate, TC</li>
+  <li>UPI ID, bank account number</li>
+  <li>ഒരു photo, നിങ്ങളുടെ signature</li>
+  <li>വിലാസം, phone number, അല്ലെങ്കിൽ വീണ്ടും വീണ്ടും type ചെയ്യേണ്ട ഒരു paragraph</li>
+</ul>
+<p>കൂടാതെ കുറെ മറ്റു ജോലികളും ഇത് ചെയ്യും:</p>
+<ul>
+  <li>clipboard history. മുൻപ് copy ചെയ്തത് വീണ്ടും paste ചെയ്യാം.</li>
+  <li>file finder, recent files-ന്റെ list</li>
+  <li>സംസാരിക്കുന്ന timer, സംസാരിക്കുന്ന calculator</li>
+  <li>battery alarm. battery full ആകുമ്പോഴും കുറയുമ്പോഴും മണി അടിക്കും.</li>
+  <li>reminders, quick notes</li>
+</ul>
+<p>ഇതിൽ നിന്ന് ഒന്നും internet-ൽ പോകുന്നില്ല. account ഇല്ല, server ഇല്ല. എല്ലാം ഈ കമ്പ്യൂട്ടറിൽ തന്നെ നിൽക്കും.</p>
+<p>screen reader ഇല്ലാതെയും ഇത് ഉപയോഗിക്കാം. screen reader ഉണ്ടെങ്കിൽ അതിലൂടെ സംസാരിക്കും. alarm-ന്റെ മണി അത് തന്നെ അടിക്കും, അതുകൊണ്ട് രണ്ടു സാഹചര്യത്തിലും കേൾക്കാം.</p>
+</section>
+
+<section aria-labelledby="ml-install" lang="ml">
+<h3 id="ml-install">ഇൻസ്റ്റാൾ ചെയ്യുന്ന വിധം</h3>
+<p>നിങ്ങൾക്ക് കിട്ടിയത് ഒരു zip file ആണ്. അതിൽ ആറു file ഉണ്ട്. ഈ മൂന്നു കാര്യങ്ങൾ ഈ ക്രമത്തിൽ ചെയ്യുക.</p>
+<ol>
+  <li><strong>Download</strong> ചെയ്യുക. ആ zip file കമ്പ്യൂട്ടറിലേക്ക് download ചെയ്യുക. അത് ഇതിനകം Downloads folder-ൽ ഉണ്ടെങ്കിൽ ഈ ഭാഗം കഴിഞ്ഞു.</li>
+  <li><strong>Extract</strong> ചെയ്യുക. zip file-ന്റെ മേൽ right-click ചെയ്ത് <em>Extract All</em> തിരഞ്ഞെടുക്കുക, പിന്നെ <em>Extract</em> അമർത്തുക. file-കൾ ഉള്ള ഒരു folder തുറക്കും.</li>
+  <li>ആ folder തുറന്ന് <strong>Install-QuickPaste.cmd</strong> എന്ന file double-click ചെയ്യുക. double-click ചെയ്യേണ്ടത് ആ ഒരു file മാത്രമാണ്.</li>
+</ol>
+<p>പിന്നെ Quick Paste ഇൻസ്റ്റാൾ ആയി എന്ന് ഒരു box പറയും. അത് അടയ്ക്കാൻ <kbd>Enter</kbd> അമർത്തുക.</p>
+<p>Windows ഒരു നീല box കാട്ടി <em>Windows protected your PC</em> എന്നു പറഞ്ഞാൽ പേടിക്കേണ്ട. പുതിയ പ്രോഗ്രാമിനോട് Windows ഇത് സാധാരണം കാണിക്കും. <kbd>Tab</kbd> അമർത്തി <em>More info</em>-ൽ എത്തുക, <kbd>Enter</kbd> അമർത്തുക, വീണ്ടും <kbd>Tab</kbd> അമർത്തി <em>Run anyway</em>-ൽ എത്തി <kbd>Enter</kbd> അമർത്തുക. ഇത് ഒരിക്കൽ മാത്രം ചെയ്താൽ മതി.</p>
+<p>Quick Paste സ്വന്തം folder-ലേക്ക് പകർന്നു വെക്കും, സ്വയം തുടങ്ങും. പിന്നീട് Windows തുടങ്ങുമ്പോഴെല്ലാം അത് സ്വയം തുടങ്ങും. വീണ്ടും തുറക്കേണ്ട ആവശ്യമില്ല.</p>
+<p>പിന്നീട് വീണ്ടും ഇൻസ്റ്റാൾ ചെയ്യണമെങ്കിൽ, ഉദാഹരണത്തിന് പുതിയൊരു copy കിട്ടിയാൽ, അതേ file വീണ്ടും double-click ചെയ്താൽ മതി. പഴയ copy മാറ്റി പുതിയത് വരും, നിങ്ങളുടെ list അതേപടി ഇരിക്കും.</p>
+<p class="note">വേറെ ഒന്നും ഇൻസ്റ്റാൾ ആകുന്നില്ല. driver ഇല്ല, service ഇല്ല, Windows-ൽ മറ്റൊരു മാറ്റവുമില്ല.</p>
+</section>
+
+<section aria-labelledby="ml-first" lang="ml">
+<h3 id="ml-first">ആദ്യത്തെ entry</h3>
+<ol>
+  <li><kbd>Control</kbd> <kbd>Alt</kbd> <kbd>Space</kbd> അമർത്തുക. Quick Paste window തുറക്കും.</li>
+  <li><kbd>Control</kbd> <kbd>Shift</kbd> <kbd>N</kbd> അമർത്തുക. പുതിയ entry-ക്കുള്ള form തുറക്കും.</li>
+  <li>ഒരു പേര് type ചെയ്യുക. ഉദാഹരണം: <em>Aadhaar number</em>.</li>
+  <li><kbd>Tab</kbd> അമർത്തി Category-യിൽ എത്തി ഒരു പേര് type ചെയ്യുക. ഉദാഹരണം: <em>ID cards</em>. ഒഴിവാക്കിയാലും കുഴപ്പമില്ല.</li>
+  <li><em>A text snippet</em> അല്ലെങ്കിൽ <em>A file on this computer</em> എന്ന് തിരഞ്ഞെടുക്കുക.</li>
+  <li>text ആണെങ്കിൽ type ചെയ്യുകയോ paste ചെയ്യുകയോ ചെയ്യുക. file ആണെങ്കിൽ <kbd>Tab</kbd> അമർത്തി path-ൽ എത്തി Browse അമർത്തി file തിരഞ്ഞെടുക്കുക.</li>
+  <li><kbd>Tab</kbd> അമർത്തി Save-ൽ എത്തി <kbd>Enter</kbd> അമർത്തുക.</li>
+</ol>
+<p>ഇനി മറ്റൊരു പ്രോഗ്രാം തുറന്ന്, text വേണ്ടിടത്ത് cursor വെച്ച്, <kbd>Control</kbd> <kbd>Alt</kbd> <kbd>Space</kbd> അമർത്തി, പേരിന്റെ കുറച്ച് അക്ഷരങ്ങൾ type ചെയ്ത് <kbd>Enter</kbd> അമർത്തുക. text അവിടെ paste ആകും.</p>
+<p>എളുപ്പവഴി: ആദ്യം എന്തെങ്കിലും copy ചെയ്യുക, പിന്നെ ഏതു പ്രോഗ്രാമിൽ നിന്നും <kbd>Control</kbd> <kbd>Alt</kbd> <kbd>S</kbd> അമർത്തുക. form നിറച്ചു തന്നെ തുറക്കും. ഒരു പേര് type ചെയ്ത് സേവ് ചെയ്യുക.</p>
+</section>
+
+<section aria-labelledby="ml-keys" lang="ml">
+<h3 id="ml-keys">കീകൾ</h3>
+<p>എല്ലാ screen-ഉം കീബോർഡ് കൊണ്ട് മാത്രം ഉപയോഗിക്കാം, mouse കൊണ്ടും ഉപയോഗിക്കാം. window-ന്റെ മുകളിൽ ഒരു menu bar ഉണ്ട്, ഒരു വരി button-കൾ ഉണ്ട്, താഴെ paste എവിടെ ആകും എന്ന് പറയുന്ന ഒരു വരിയുണ്ട്.</p>
+<p><kbd>Control</kbd> <kbd>Alt</kbd> <kbd>M</kbd> അമർത്തിയാൽ എല്ലാം ഉള്ള menu തുറക്കും. ഓരോ item-ന്റെയും മുന്നിൽ അതിന്റെ അക്ഷരം bracket-ൽ ഉണ്ട്, ഉദാഹരണം <em>(N) New reminder</em>. menu തുറന്നിരിക്കുമ്പോൾ ആ അക്ഷരം അമർത്തിയാൽ item ഉടനെ നടക്കും.</p>
+<p>Tools-ൽ <em>Letters in the list</em> എന്ന ഒരു setting ഉണ്ട്. entries list തുറന്നിരിക്കുമ്പോൾ ഒരു അക്ഷരം അമർത്തിയാൽ എന്ത് നടക്കണം എന്ന് അത് തീരുമാനിക്കും:</p>
+<ul>
+  <li><em>Filter entries</em>, ഇതാണ് default. അക്ഷരം type ചെയ്താൽ പേരിന്റെ ഒരു ഭാഗം type ചെയ്ത് തിരയാം.</li>
+  <li><em>Run menu commands</em>. അക്ഷരം അമർത്തിയാൽ ആ അക്ഷരമുള്ള menu item നടക്കും. തിരയണമെങ്കിൽ <kbd>/</kbd> അമർത്തി തുടങ്ങുക.</li>
+</ul>
+
+<table>
+<caption>എല്ലാ കീകളും, അവ ചെയ്യുന്ന കാര്യവും</caption>
+<thead>
+<tr><th scope="col">കീ</th><th scope="col">എന്ത് ചെയ്യും</th><th scope="col">എവിടെ</th></tr>
+</thead>
+<tbody>
+<tr><td><kbd>Control</kbd> <kbd>Alt</kbd> <kbd>Space</kbd></td><td>നിങ്ങളുടെ entries തുറക്കും</td><td>എവിടെയും</td></tr>
+<tr><td><kbd>Control</kbd> <kbd>Alt</kbd> <kbd>M</kbd></td><td>എല്ലാം ഉള്ള menu തുറക്കും</td><td>എവിടെയും</td></tr>
+<tr><td><kbd>Control</kbd> <kbd>Alt</kbd> <kbd>V</kbd></td><td>clipboard history</td><td>എവിടെയും</td></tr>
+<tr><td><kbd>Control</kbd> <kbd>Alt</kbd> <kbd>F</kbd></td><td>file കണ്ടെത്താൻ</td><td>എവിടെയും</td></tr>
+<tr><td><kbd>Control</kbd> <kbd>Alt</kbd> <kbd>R</kbd></td><td>ഈയിടെ തുറന്ന file-കൾ</td><td>എവിടെയും</td></tr>
+<tr><td><kbd>Control</kbd> <kbd>Alt</kbd> <kbd>T</kbd></td><td>timer</td><td>എവിടെയും</td></tr>
+<tr><td><kbd>Control</kbd> <kbd>Alt</kbd> <kbd>K</kbd></td><td>calculator</td><td>എവിടെയും</td></tr>
+<tr><td><kbd>Control</kbd> <kbd>Alt</kbd> <kbd>S</kbd></td><td>clipboard-ൽ ഉള്ളത് ഒരു entry ആയി സേവ് ചെയ്യും</td><td>എവിടെയും</td></tr>
+<tr><td><kbd>Control</kbd> <kbd>Alt</kbd> <kbd>Q</kbd></td><td>quick note</td><td>എവിടെയും</td></tr>
+<tr><td><kbd>Control</kbd> <kbd>Alt</kbd> <kbd>J</kbd></td><td>copy ചെയ്യുന്നത് ശേഖരിക്കും. വീണ്ടും അമർത്തിയാൽ എല്ലാം ഒന്നായി ചേർക്കും.</td><td>എവിടെയും</td></tr>
+<tr><td>ഒരു അക്ഷരം</td><td>കാണുന്നത് filter ചെയ്യും</td><td>list-ൽ</td></tr>
+<tr><td><kbd>1</kbd> മുതൽ <kbd>9</kbd></td><td>ആ category-യിലേക്ക് പോകും</td><td>list-ൽ</td></tr>
+<tr><td><kbd>0</kbd></td><td>എല്ലാ category-യിലേക്കും തിരികെ</td><td>list-ൽ</td></tr>
+<tr><td><kbd>/</kbd></td><td>letters menu commands ആണെങ്കിൽ filter തുടങ്ങും</td><td>list-ൽ</td></tr>
+<tr><td><kbd>Up</kbd> <kbd>Down</kbd></td><td>list-ൽ നീങ്ങും</td><td>list-ൽ</td></tr>
+<tr><td><kbd>Enter</kbd></td><td>paste ചെയ്യും, തുറക്കും, തിരഞ്ഞെടുക്കും, തിരയും</td><td>list-ൽ</td></tr>
+<tr><td><kbd>Escape</kbd></td><td>filter മായ്ക്കും, ഒരു പടി പിന്നോട്ട് പോകും, പിന്നെ അടയ്ക്കും</td><td>list-ൽ</td></tr>
+<tr><td><kbd>F10</kbd></td><td>menu</td><td>list-ൽ</td></tr>
+<tr><td><kbd>F1</kbd></td><td>കീകളുടെ list</td><td>list-ൽ</td></tr>
+<tr><td><kbd>F2</kbd></td><td>നിങ്ങളുടെ category-കളും അവയുടെ നമ്പറും</td><td>list-ൽ</td></tr>
+<tr><td><kbd>F3</kbd></td><td>തിരഞ്ഞെടുത്ത entry മുഴുവനായി വായിക്കും</td><td>list-ൽ</td></tr>
+<tr><td><kbd>F9</kbd></td><td>clipboard-ൽ ഉള്ളത് ഒരു entry ആയി സേവ് ചെയ്യും</td><td>list-ൽ</td></tr>
+<tr><td><kbd>Delete</kbd></td><td>തിരഞ്ഞെടുത്ത entry, clipboard item, അല്ലെങ്കിൽ reminder ഒഴിവാക്കും</td><td>list-ൽ</td></tr>
+<tr><td><kbd>Applications</kbd> കീ</td><td>shortcut, ഒരു വരിയായി paste, clipboard മായ്ക്കൽ, edit, delete</td><td>list-ൽ</td></tr>
+<tr><td><kbd>Control</kbd> <kbd>1</kbd> മുതൽ <kbd>9</kbd></td><td>ആ നമ്പറുള്ള entry paste ചെയ്യും</td><td>list-ൽ</td></tr>
+<tr><td><kbd>Control</kbd> <kbd>O</kbd></td><td>തിരഞ്ഞെടുത്ത file തുറക്കും</td><td>list-ൽ</td></tr>
+<tr><td><kbd>Control</kbd> <kbd>P</kbd></td><td>clipboard item pin ചെയ്യും, അല്ലെങ്കിൽ pin മാറ്റും</td><td>list-ൽ</td></tr>
+<tr><td><kbd>Control</kbd> <kbd>L</kbd></td><td>ഒരു വരിയായി paste ചെയ്യും</td><td>list-ൽ</td></tr>
+<tr><td><kbd>Control</kbd> <kbd>Shift</kbd> <kbd>C</kbd></td><td>file-ന്റെ path text ആയി copy ചെയ്യും</td><td>list-ൽ</td></tr>
+<tr><td><kbd>Control</kbd> <kbd>Shift</kbd> <kbd>N</kbd></td><td>പുതിയ entry</td><td>list-ൽ</td></tr>
+<tr><td><kbd>Control</kbd> <kbd>Shift</kbd> <kbd>E</kbd></td><td>entry edit ചെയ്യും</td><td>list-ൽ</td></tr>
+<tr><td><kbd>Control</kbd> <kbd>Shift</kbd> <kbd>B</kbd></td><td>backup എടുക്കും</td><td>list-ൽ</td></tr>
+<tr><td><kbd>Control</kbd> <kbd>Shift</kbd> <kbd>I</kbd></td><td>backup തിരികെ കൊണ്ടുവരും</td><td>list-ൽ</td></tr>
+<tr><td><kbd>Control</kbd> <kbd>Shift</kbd> <kbd>A</kbd></td><td>Windows-നൊപ്പം തുടങ്ങുന്നത് on അല്ലെങ്കിൽ off</td><td>list-ൽ</td></tr>
+<tr><td><kbd>Control</kbd> <kbd>Shift</kbd> <kbd>Q</kbd></td><td>Quick Paste അടയ്ക്കും</td><td>list-ൽ</td></tr>
+<tr><td>bracket-ൽ ഉള്ള അക്ഷരം</td><td>ആ item ഉടനെ നടക്കും</td><td>menu-വിൽ</td></tr>
+<tr><td><kbd>Up</kbd> <kbd>Down</kbd>, <kbd>Enter</kbd></td><td>ഒരു item-ൽ എത്തി അത് നടത്തും</td><td>menu-വിൽ</td></tr>
+<tr><td><kbd>Escape</kbd></td><td>entries-ലേക്ക് തിരികെ</td><td>menu-വിൽ</td></tr>
+</tbody>
+</table>
+
+<p>ഒരു file entry chat പ്രോഗ്രാമിലേക്കോ browser-ലേക്കോ പോകുന്നതിന് മുൻപ് ഓരോ തവണയും ചോദിക്കും. default ഉത്തരം No ആണ്. മറ്റു പ്രോഗ്രാമുകളിൽ ആദ്യത്തെ തവണ മാത്രം ചോദിച്ച് Yes ഓർത്തു വെക്കും.</p>
+</section>
+
+<section aria-labelledby="ml-battery" lang="ml">
+<h3 id="ml-battery">battery alarm, അത് എങ്ങനെ നിർത്താം</h3>
+<p>battery full ആയി charger plug-in ചെയ്തു തന്നെ ഇരുന്നാൽ Quick Paste മണി അടിക്കും. നാലു തവണ അടിക്കും, കുറച്ചു നേരം നിർത്തും, പിന്നെ കുറച്ചു മിനിറ്റു കൂടുമ്പോൾ വീണ്ടും അടിക്കും. charger ഊരിയാൽ ഉടനെ നിർത്തും.</p>
+<p>battery കുറവാണെങ്കിലും അതുപോലെ അടിക്കും. charger ഇട്ടാൽ നിർത്തും.</p>
+<p>ഈ മണി Quick Paste തന്നെ ഉണ്ടാക്കുന്നതാണ്. screen reader off ആണെങ്കിലും, speech Off ആണെങ്കിലും, screen reader ഇല്ലാത്ത കമ്പ്യൂട്ടറിലും അത് കേൾക്കും.</p>
+<p>അതേ സമയം screen reader ഉണ്ടെങ്കിൽ ഒരു വാചകം പറയും, screen-ൽ ഒരു ചെറിയ box കാണിക്കും. അതുകൊണ്ട് കേൾക്കുന്നവർക്കും കാണുന്നവർക്കും ഒരുപോലെ അറിയാം.</p>
+<p><strong>മണി നിർത്താൻ:</strong></p>
+<ul>
+  <li>charger ഊരുക. battery full ആയതിന്റെ മണി ഉടനെ നിൽക്കും.</li>
+  <li>battery കുറവിന്റെ മണി നിർത്താൻ charger ഇടുക.</li>
+  <li>charger-ൽ തൊടാതെ നിർത്തണമെങ്കിൽ, <kbd>Control</kbd> <kbd>Alt</kbd> <kbd>M</kbd> അമർത്തി <em>Battery alarm settings</em> തുറന്ന് ആദ്യത്തെ box-ലെ tick മാറ്റുക.</li>
+</ul>
+<p>box-ലെ OK അമർത്തിയാൽ box മാത്രം അടയും. charger മാറുന്നതു വരെ മണി അടിച്ചുകൊണ്ടിരിക്കും. അതാണ് അതിന്റെ ഉദ്ദേശ്യം.</p>
+<p>ഏതു ശതമാനത്തിൽ അടിക്കണം, എത്ര മിനിറ്റു കൂടുമ്പോൾ വീണ്ടും അടിക്കണം, ഇതെല്ലാം അതേ screen-ൽ മാറ്റാം.</p>
+</section>
+
+<section aria-labelledby="ml-reminders" lang="ml">
+<h3 id="ml-reminders">reminders</h3>
+<p>menu-വിൽ <em>New reminder</em> എന്നത് എന്ത് ഓർമ്മിപ്പിക്കണം, എപ്പോൾ എന്ന് ചോദിക്കും. <em>3 pm</em>, <em>15:30</em>, അല്ലെങ്കിൽ <em>20</em> എന്നു കൊടുത്താൽ ഇരുപതു മിനിറ്റു കഴിഞ്ഞ് എന്ന് മനസ്സിലാക്കും.</p>
+<p>സമയമാകുമ്പോൾ മണി അടിക്കും, reminder പറയും, screen-ൽ ഒരു box വരും.</p>
+<p>അതേ menu-വിലെ <em>My reminders</em> എല്ലാ reminder-കളും ഏറ്റവും അടുത്തത് ആദ്യം എന്ന ക്രമത്തിൽ കാണിക്കും. Delete അമർത്തിയാൽ ചോദിച്ചിട്ട് ഒഴിവാക്കും.</p>
+<p class="note">reminder അടിക്കാൻ Quick Paste ഓടിക്കൊണ്ടിരിക്കണം. Windows-നൊപ്പം അത് തുടങ്ങുന്നതുകൊണ്ട് സാധാരണ ഓടിക്കൊണ്ടിരിക്കും. അടച്ചു വെച്ചിരുന്നെങ്കിൽ പിന്നീട് തുറക്കുമ്പോൾ വിട്ടുപോയ reminder ഉടനെ അടിക്കും. വൈകും, പക്ഷേ നഷ്ടമാകില്ല.</p>
+</section>
+
+<section aria-labelledby="ml-backup" lang="ml">
+<h3 id="ml-backup">backup-ഉം password-ഉം</h3>
+<p>നിങ്ങളുടെ list ഈ കമ്പ്യൂട്ടറിലെ Windows account-ലേക്ക് പൂട്ടിയിരിക്കുന്നു. അതുകൊണ്ട് സുരക്ഷയുണ്ട്, പക്ഷേ മറ്റൊരു കമ്പ്യൂട്ടറിൽ അത് തുറക്കാൻ പറ്റില്ല. അതിനാണ് backup.</p>
+<p><kbd>Control</kbd> <kbd>Shift</kbd> <kbd>B</kbd> അമർത്തി മൂന്നിൽ ഒന്ന് തിരഞ്ഞെടുക്കുക:</p>
+<ul>
+  <li><strong>പേരുകളും path-കളും മാത്രം.</strong> ചെറുത്. മറ്റൊരു കമ്പ്യൂട്ടറിൽ file-കൾ അതേ path-ൽ വെക്കണം.</li>
+  <li><strong>പേരുകളും path-കളും file-കളുടെ copy-യും.</strong> വലുത്, പക്ഷേ file-കളും കൂടെ വരും.</li>
+  <li><strong>എല്ലാം, ഒരു password ഇട്ട് പൂട്ടി.</strong> രണ്ടാമത്തേതു പോലെ തന്നെ, പക്ഷേ password ഇല്ലാതെ അത് തുറക്കാൻ പറ്റില്ല.</li>
+</ul>
+<p>ആദ്യത്തെ രണ്ടും സാധാരണ zip file ആണ്. ആർക്കു കിട്ടിയാലും തുറക്കാം, അതുകൊണ്ട് അത് സൂക്ഷിക്കണം.</p>
+<p>മൂന്നാമത്തേതിന് Quick Paste സ്വന്തം ചെറിയ window-ൽ രണ്ടു തവണ password ചോദിക്കും. ആ password എവിടെയും എഴുതി വെക്കുന്നില്ല, file-ലും backup-ലും ഇല്ല. മറന്നാൽ ആ backup തുറക്കാൻ പറ്റില്ല, മറ്റാർക്കും തരാനും പറ്റില്ല. അതുകൊണ്ട് password എവിടെയെങ്കിലും സുരക്ഷിതമായി എഴുതി വെക്കുക.</p>
+<p><kbd>Control</kbd> <kbd>Shift</kbd> <kbd>I</kbd> അമർത്തിയാൽ മൂന്നു തരം backup-കളിൽ ഏതും തിരികെ കൊണ്ടുവരാം. ഈ കമ്പ്യൂട്ടറിൽ file ഇല്ലാത്ത entry-കൾ ഏതെന്ന് അത് പറയും.</p>
+</section>
+
+<section aria-labelledby="ml-speech" lang="ml">
+<h3 id="ml-speech">speech, അത് എങ്ങനെ off ചെയ്യാം</h3>
+<p>ഇവിടെ ഒന്നും ഓടാൻ screen reader വേണ്ട. screen reader ഉണ്ടെങ്കിൽ അതിലൂടെ സംസാരിക്കും, അപ്പോഴാണ് Malayalam ശരിയായ ശബ്ദത്തിൽ വായിക്കുന്നത്. battery-യുടെ മണിയും timer-ഉം സ്വന്തം ശബ്ദം ഉണ്ടാക്കും.</p>
+<p>menu-വിൽ <em>Speech</em> എന്നതിൽ മൂന്നു setting ഉണ്ട്:</p>
+<ul>
+  <li><strong>Auto</strong>, ഇതാണ് default. screen reader ഓടിക്കൊണ്ടിരിക്കുമ്പോൾ മാത്രം അതിലൂടെ സംസാരിക്കും. screen reader ഇല്ലെങ്കിൽ ഒന്നും പറയില്ല. അതുകൊണ്ട് കാണുന്ന ഒരാളെ അത് ശല്യപ്പെടുത്തില്ല.</li>
+  <li><strong>Always.</strong> screen reader ഉണ്ടെങ്കിൽ അത്, ഇല്ലെങ്കിൽ Windows-ന്റെ സ്വന്തം ശബ്ദം.</li>
+  <li><strong>Off.</strong> ഒരിക്കലും സംസാരിക്കില്ല. മണിയും timer-ഉം അടിക്കും.</li>
+</ul>
+<p><kbd>Control</kbd> <kbd>Alt</kbd> <kbd>M</kbd> അമർത്തി <em>Speech is</em> എന്നു തുടങ്ങുന്ന item അമർത്തുക. ഓരോ തവണയും അടുത്ത setting-ലേക്ക് പോകും, പുതിയത് പറയും. window-ന്റെ താഴത്തെ വരിയിൽ ഏതാണ് എന്ന് കാണാം.</p>
+</section>
+
+<section aria-labelledby="ml-where" lang="ml">
+<h3 id="ml-where">ഫയലുകൾ എവിടെ സൂക്ഷിക്കുന്നു</h3>
+<ul>
+  <li>പ്രോഗ്രാം: <code>%LOCALAPPDATA%\QuickPaste</code></li>
+  <li>നിങ്ങളുടെ list: <code>%APPDATA%\QuickPaste\vault.dat</code></li>
+  <li>നിങ്ങളുടെ file-കൾ: ഇപ്പോൾ ഇരിക്കുന്നിടത്തു തന്നെ. Quick Paste path മാത്രമാണ് സൂക്ഷിക്കുന്നത്. നിങ്ങൾ backup എടുക്കുമ്പോൾ മാത്രമേ file-കളുടെ copy ഉണ്ടാകൂ.</li>
+</ul>
+<p>list നിങ്ങളുടെ Windows account-ലേക്ക് പൂട്ടിയിരിക്കുന്നു. മറ്റൊരു പ്രോഗ്രാമിന് അത് വായിക്കാൻ പറ്റില്ല, മറ്റൊരു കമ്പ്യൂട്ടറിൽ തുറക്കാനും പറ്റില്ല.</p>
+<p>ഒന്നും പുറത്തേക്ക് പോകുന്നില്ല. internet connection ഇല്ല, account ഇല്ല, server ഇല്ല.</p>
+</section>
+
+<section aria-labelledby="ml-updates" lang="ml">
+<h3 id="ml-updates">അപ്ഡേറ്റുകൾ</h3>
+<p>സ്വയം അപ്ഡേറ്റ് ആകുന്ന ഒരു സംവിധാനവുമില്ല. Quick Paste ഒരിക്കലും internet-ലേക്ക് കടക്കുന്നില്ല, ഒന്നും download ചെയ്യുന്നുമില്ല.</p>
+<p>menu-വിൽ <em>Check for updates</em> എന്ന ഒരു item ഉണ്ട്. അത് നിങ്ങളുടെ browser-ൽ update page തുറക്കും, നിങ്ങൾ അത് അമർത്തുമ്പോൾ മാത്രം. പ്രോഗ്രാം തന്നെ ഒരു request-ഉം അയക്കുന്നില്ല.</p>
+<p>ഏത് വിലാസം തുറക്കും എന്ന് About box-ൽ കാണാം.</p>
+</section>
+
+<section aria-labelledby="ml-trouble" lang="ml">
+<h3 id="ml-trouble">എന്തെങ്കിലും ശരിയാകുന്നില്ലെങ്കിൽ</h3>
+<ul>
+  <li><strong>ഒരു കീ അമർത്തിയിട്ട് ഒന്നും നടക്കുന്നില്ല.</strong> മറ്റൊരു പ്രോഗ്രാം ആ കീ ഉപയോഗിക്കുന്നുണ്ടാകാം. Quick Paste തുടങ്ങുമ്പോൾ അത് പറയും, കിട്ടാത്ത കീകൾ ഏതെന്ന് കാണിക്കും. window തുറന്നിരിക്കുമ്പോൾ എല്ലാം പ്രവർത്തിക്കും.</li>
+  <li><strong>paste ആകുന്നില്ല.</strong> വീണ്ടും <kbd>Control</kbd> <kbd>Alt</kbd> <kbd>Space</kbd> അമർത്തി വീണ്ടും <kbd>Enter</kbd> അമർത്തുക. നിങ്ങൾ paste ചെയ്യുന്ന പ്രോഗ്രാം administrator ആയി ഓടുകയാണെങ്കിൽ സാധാരണ പ്രോഗ്രാമിൽ നിന്നുള്ള paste Windows തടയും. അത് Windows-ന്റെ സ്വഭാവമാണ്, Quick Paste-ന്റെ കുറ്റമല്ല.</li>
+  <li><strong>ഒരു file attach ആകുന്നില്ല.</strong> <kbd>Control</kbd> <kbd>O</kbd> അമർത്തി file ശരിക്കും ഉണ്ടോ എന്ന് നോക്കുക. file ഇല്ല എന്ന് പറഞ്ഞാൽ <kbd>Control</kbd> <kbd>Shift</kbd> <kbd>E</kbd> അമർത്തി entry-യെ ആ file-ലേക്ക് വീണ്ടും ചൂണ്ടിക്കാണിക്കുക.</li>
+  <li><strong>Windows "Windows protected your PC" എന്ന് പറയുന്നു.</strong> <kbd>Tab</kbd> അമർത്തി <em>More info</em>-ൽ എത്തുക, <kbd>Enter</kbd> അമർത്തുക, വീണ്ടും <kbd>Tab</kbd> അമർത്തി <em>Run anyway</em>-ൽ എത്തി <kbd>Enter</kbd> അമർത്തുക. ഒരിക്കൽ മാത്രം.</li>
+  <li><strong>ഇത് ഒഴിവാക്കണം.</strong> <kbd>Control</kbd> <kbd>Shift</kbd> <kbd>Q</kbd> അമർത്തി അടയ്ക്കുക. പൂർണ്ണമായി ഒഴിവാക്കാൻ മുകളിൽ പറഞ്ഞ രണ്ടു folder-കളും delete ചെയ്യുക, Startup folder-ൽ നിന്ന് Quick Paste shortcut-ഉം ഒഴിവാക്കുക.</li>
+</ul>
+</section>
+
+<section aria-labelledby="ml-source" lang="ml">
+<h3 id="ml-source">source code</h3>
+<p>ഇത് ഒരു അടച്ച പെട്ടിയല്ല. ഈ guide ഇരിക്കുന്ന അതേ folder-ൽ <strong>QuickPaste.ps1</strong> എന്ന file ഉണ്ട്. അതാണ് പ്രോഗ്രാമ് മുഴുവൻ, സാധാരണ text ആയി. കുറച്ച് code വായിക്കാൻ അറിയാവുന്ന ആർക്കും അത് മുഴുവൻ വായിച്ച് ഇത് എന്ത് ചെയ്യുന്നു എന്ന് കാണാം.</p>
+<p>ഇതിനെക്കുറിച്ച് ഒരു ചെറിയ പേജ് കൂടി ഉണ്ട്: <a href="Source.html">Source.html</a>, ഇതേ folder-ൽ.</p>
+<p>ഇത് Windows PowerShell-ൽ എഴുതിയതാണ്. Windows PowerShell Windows-ൽ തന്നെ ഉണ്ട്. അതുകൊണ്ടാണ് വേറെ ഒന്നും download ചെയ്യേണ്ടതില്ലാത്തത്, വിശ്വസിക്കുന്നതിനു പകരം വായിച്ച് നോക്കാനും പറ്റുന്നത്.</p>
+</section>
+
+<p class="back" lang="ml"><a href="#top">മുകളിലേക്ക് തിരികെ</a></p>
+
+</main>
+</body>
+</html>

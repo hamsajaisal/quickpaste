@@ -1,0 +1,17 @@
+# Nothing much: this folder is meant to hold the source and what it builds.
+
+# Windows clutter
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+
+# Editors
+.vscode/
+*.swp
+
+# The two built files are normally committed, because they are what people
+# download. Uncomment these lines if you would rather build them yourself and
+# not keep them in the repository.
+# QuickPaste.zip
+# Install-QuickPaste.cmd
