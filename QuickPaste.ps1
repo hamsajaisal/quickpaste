@@ -3739,7 +3739,6 @@ function Build-Window {
     $list.Font = $font
     $list.IntegralHeight = $false
     $list.BorderStyle = 'FixedSingle'
-    $list.HideSelection = $false
     $list.AccessibleName = 'List'
     $list.AccessibleDescription = 'Type to filter, Enter does the thing'
     $form.Controls.Add($list)
@@ -4842,7 +4841,7 @@ function Get-LauncherText {
         'rem Windows marks files that came from the internet. Unblock our own script quietly.',
         'powershell -NoProfile -ExecutionPolicy Bypass -Command "try { Get-ChildItem -LiteralPath ''%~dp0'' -Filter *.ps1 -ErrorAction Stop | Unblock-File } catch { }" >nul 2>&1',
         '',
-        'start "" powershell -NoProfile -STA -ExecutionPolicy Bypass -WindowStyle Hidden -File "%~dp0QuickPaste.ps1"',
+        'start "" conhost.exe --headless powershell -NoProfile -STA -ExecutionPolicy Bypass -WindowStyle Hidden -File "%~dp0QuickPaste.ps1"',
         '',
         'endlocal'
     )
@@ -5189,6 +5188,20 @@ try {
     [System.Windows.Forms.Application]::Run($form)
 
     foreach ($h in @($script:HotkeyTable)) { try { $hot.Unreg([int]$h.Id) } catch { } }
+}
+catch {
+    # The window is hidden at start, so an error has to be shown, not swallowed.
+    $err = $_
+    try {
+        ($err | Out-String) + $err.ScriptStackTrace |
+            Set-Content -LiteralPath (Join-Path $script:DataDir 'error.log') -Encoding UTF8
+    }
+    catch { }
+    try {
+        [void][System.Windows.Forms.MessageBox]::Show(
+            ('Quick Paste stopped because of an error:' + "`r`n`r`n" + $err.Exception.Message), 'Quick Paste')
+    }
+    catch { }
 }
 finally {
     try { if (Test-Path -LiteralPath $script:PidFile) { Remove-Item -LiteralPath $script:PidFile -Force } } catch { }
