@@ -4,7 +4,7 @@ reader when one is running, and it works without one.
 
 WHAT IT IS
 - Your entries: a number, a UPI ID, an address, or a file such as an Aadhaar PDF.
-  Control Alt Space opens the list, type a few letters, Enter pastes it into
+  Control Alt P opens the list, type a few letters, Enter pastes it into
   whatever app you were in.
 - A clipboard history you can search, a file finder, recent files, a speaking
   timer, a speaking calculator, a battery alarm, a startup manager, disk space.
@@ -12,13 +12,13 @@ WHAT IT IS
 
 HOW TO START
 Once it is installed it runs in the background and starts with Windows by itself.
-There is nothing to click: press Control Alt Space for your entries, or Control Alt M
+There is nothing to click: press Control Alt P for your entries, or Control Alt M
 for the menu.
 To start it by hand, double-click QuickPaste.cmd in this folder.
 To install or update it again, double-click Install-QuickPaste.cmd where you saved it.
 
 YOUR FIRST ENTRY
-1. Press Control Alt Space.
+1. Press Control Alt P.
 2. Press Control Shift N.
 3. Type a name, for example: Aadhaar number
 4. Tab to Category and type one, for example: ID cards
@@ -40,7 +40,7 @@ THE KEYS
 
 GLOBAL, IN ANY APP
 
-Control Alt Space    your entries
+Control Alt P        your entries
 Control Alt M        the menu of everything
 Control Alt V        clipboard history
 Control Alt F        find a file
@@ -207,7 +207,7 @@ backup is for. Your files stay where they are; Quick Paste stores the path.
 IF SOMETHING IS WRONG
 A hotkey does nothing: another program may already own it. Quick Paste says so
 when it starts. The list still works while its window is open.
-Nothing pastes: press Control Alt Space again and press Enter again. If the app
+Nothing pastes: press Control Alt P again and press Enter again. If the app
 runs as administrator, Windows blocks pastes from ordinary programs.
 A file will not attach: press Control O to check it is really there. If the list
 says "File is missing", press Control Shift E and point it at the file again.

@@ -11,7 +11,7 @@ It was written for a screen reader user in Kerala, and it is made to be used wit
 
 ## What it does
 
-- **Entries.** Save a name and either a piece of text or a file. Press `Control Alt Space` anywhere, type a few letters of the name, press `Enter`, and it is pasted into the app you came from. A file entry is attached the same way.
+- **Entries.** Save a name and either a piece of text or a file. Press `Control Alt P` anywhere, type a few letters of the name, press `Enter`, and it is pasted into the app you came from. A file entry is attached the same way.
 - **Clipboard history.** `Control Alt V` shows the last 25 things you copied, searchable, with pinning, and a history that lives in the same encrypted file.
 - **Collect and join.** `Control Alt J` collects copies one by one and joins them into one clipboard item.
 - **Quick notes and reminders.** `Control Alt Q` for a note; reminders that ring, speak and show a box.
@@ -40,7 +40,7 @@ There is a longer guide, in English and Malayalam on one page: `QuickPaste-Guide
 
 | Key | What it does |
 | --- | --- |
-| `Control Alt Space` | Your entries, from any app |
+| `Control Alt P` | Your entries, from any app |
 | `Control Alt M` | The menu of everything |
 | `Control Alt V` | Clipboard history |
 | `Control Alt F` | Find a file |

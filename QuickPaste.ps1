@@ -942,7 +942,7 @@ function Get-MenuLetter {
 
 function Get-MenuItems {
     $items = @()
-    $items += @{ Key = 'paste';     Text = 'Paste an entry. Control Alt Space.' }
+    $items += @{ Key = 'paste';     Text = 'Paste an entry. Control Alt P.' }
     $items += @{ Key = 'history';   Text = 'Clipboard history. Control Alt V.' }
     $word = 'off'
     if ($script:Settings.ClipHistory) { $word = 'on' }
@@ -3488,7 +3488,7 @@ function Get-KeyLines {
     return @(
         'GLOBAL, IN ANY APP',
         '',
-        'Control Alt Space    your entries',
+        'Control Alt P        your entries',
         'Control Alt M        the menu of everything',
         'Control Alt V        clipboard history',
         'Control Alt F        find a file',
@@ -3864,7 +3864,7 @@ function Build-Window {
         [void]$menuBar.Items.Add($miEdit)
 
         $miTools = New-Object System.Windows.Forms.ToolStripMenuItem('&Tools')
-        [void]$miTools.DropDownItems.Add((& $mkItem 'Paste an entry' 'paste' 'Ctrl+Alt+Space'))
+        [void]$miTools.DropDownItems.Add((& $mkItem 'Paste an entry' 'paste' 'Ctrl+Alt+P'))
         [void]$miTools.DropDownItems.Add((& $mkItem 'Clipboard history' 'history' 'Ctrl+Alt+V'))
         [void]$miTools.DropDownItems.Add((& $mkItem 'Keep clipboard history on or off' 'histtoggle' ''))
         [void]$miTools.DropDownItems.Add((& $mkItem 'Clear all clipboard history' 'histclear' ''))
@@ -4390,7 +4390,7 @@ function Get-GuideText {
 <section aria-labelledby="en-first">
 <h3 id="en-first">Your first entry</h3>
 <ol>
-  <li>Press <kbd>Control</kbd> <kbd>Alt</kbd> <kbd>Space</kbd>. The Quick Paste window opens.</li>
+  <li>Press <kbd>Control</kbd> <kbd>Alt</kbd> <kbd>P</kbd>. The Quick Paste window opens.</li>
   <li>Press <kbd>Control</kbd> <kbd>Shift</kbd> <kbd>N</kbd>. A form opens for a new entry.</li>
   <li>Type a name. For example: <em>Aadhaar number</em>.</li>
   <li>Press <kbd>Tab</kbd> to Category and type one. For example: <em>ID cards</em>. You can leave it empty.</li>
@@ -4398,7 +4398,7 @@ function Get-GuideText {
   <li>If it is text, type it or paste it. If it is a file, press <kbd>Tab</kbd> to the path, press the Browse button, and pick the file.</li>
   <li>Press <kbd>Tab</kbd> to Save and press <kbd>Enter</kbd>.</li>
 </ol>
-<p>Now open any other program, put the cursor where the text should go, press <kbd>Control</kbd> <kbd>Alt</kbd> <kbd>Space</kbd>, type a few letters of the name, and press <kbd>Enter</kbd>. The text is pasted there.</p>
+<p>Now open any other program, put the cursor where the text should go, press <kbd>Control</kbd> <kbd>Alt</kbd> <kbd>P</kbd>, type a few letters of the name, and press <kbd>Enter</kbd>. The text is pasted there.</p>
 <p>A quicker way: copy something first, then press <kbd>Control</kbd> <kbd>Alt</kbd> <kbd>S</kbd> from any program. The form opens already filled in. Type a name and save.</p>
 </section>
 
@@ -4418,7 +4418,7 @@ function Get-GuideText {
 <tr><th scope="col">Key</th><th scope="col">What it does</th><th scope="col">Where</th></tr>
 </thead>
 <tbody>
-<tr><td><kbd>Control</kbd> <kbd>Alt</kbd> <kbd>Space</kbd></td><td>Open your entries</td><td>Anywhere</td></tr>
+<tr><td><kbd>Control</kbd> <kbd>Alt</kbd> <kbd>P</kbd></td><td>Open your entries</td><td>Anywhere</td></tr>
 <tr><td><kbd>Control</kbd> <kbd>Alt</kbd> <kbd>M</kbd></td><td>Open the menu of everything</td><td>Anywhere</td></tr>
 <tr><td><kbd>Control</kbd> <kbd>Alt</kbd> <kbd>V</kbd></td><td>Clipboard history</td><td>Anywhere</td></tr>
 <tr><td><kbd>Control</kbd> <kbd>Alt</kbd> <kbd>F</kbd></td><td>Find a file</td><td>Anywhere</td></tr>
@@ -4533,7 +4533,7 @@ function Get-GuideText {
 <h3 id="en-trouble">If something does not work</h3>
 <ul>
   <li><strong>A key does nothing.</strong> Another program may already use that key. Quick Paste says so when it starts, and names the ones it could not get. Everything still works while its window is open.</li>
-  <li><strong>Nothing is pasted.</strong> Press <kbd>Control</kbd> <kbd>Alt</kbd> <kbd>Space</kbd> again and press <kbd>Enter</kbd> again. If the program you are pasting into runs as administrator, Windows blocks a paste from an ordinary program; that is Windows, not Quick Paste.</li>
+  <li><strong>Nothing is pasted.</strong> Press <kbd>Control</kbd> <kbd>Alt</kbd> <kbd>P</kbd> again and press <kbd>Enter</kbd> again. If the program you are pasting into runs as administrator, Windows blocks a paste from an ordinary program; that is Windows, not Quick Paste.</li>
   <li><strong>A file will not attach.</strong> Press <kbd>Control</kbd> <kbd>O</kbd> to check the file is really there. If the list says the file is missing, press <kbd>Control</kbd> <kbd>Shift</kbd> <kbd>E</kbd> and point the entry at the file again.</li>
   <li><strong>Windows says "Windows protected your PC".</strong> Press <kbd>Tab</kbd> to <em>More info</em>, press <kbd>Enter</kbd>, press <kbd>Tab</kbd> to <em>Run anyway</em>, press <kbd>Enter</kbd>. Once only.</li>
   <li><strong>You want it gone.</strong> Press <kbd>Control</kbd> <kbd>Shift</kbd> <kbd>Q</kbd> to quit it. To remove it completely, delete the two folders named above, and remove the Quick Paste shortcut from the Startup folder.</li>
@@ -4607,7 +4607,7 @@ function Get-GuideText {
 <section aria-labelledby="ml-first" lang="ml">
 <h3 id="ml-first">ആദ്യത്തെ entry</h3>
 <ol>
-  <li><kbd>Control</kbd> <kbd>Alt</kbd> <kbd>Space</kbd> അമർത്തുക. Quick Paste window തുറക്കും.</li>
+  <li><kbd>Control</kbd> <kbd>Alt</kbd> <kbd>P</kbd> അമർത്തുക. Quick Paste window തുറക്കും.</li>
   <li><kbd>Control</kbd> <kbd>Shift</kbd> <kbd>N</kbd> അമർത്തുക. പുതിയ entry-ക്കുള്ള form തുറക്കും.</li>
   <li>ഒരു പേര് type ചെയ്യുക. ഉദാഹരണം: <em>Aadhaar number</em>.</li>
   <li><kbd>Tab</kbd> അമർത്തി Category-യിൽ എത്തി ഒരു പേര് type ചെയ്യുക. ഉദാഹരണം: <em>ID cards</em>. ഒഴിവാക്കിയാലും കുഴപ്പമില്ല.</li>
@@ -4615,7 +4615,7 @@ function Get-GuideText {
   <li>text ആണെങ്കിൽ type ചെയ്യുകയോ paste ചെയ്യുകയോ ചെയ്യുക. file ആണെങ്കിൽ <kbd>Tab</kbd> അമർത്തി path-ൽ എത്തി Browse അമർത്തി file തിരഞ്ഞെടുക്കുക.</li>
   <li><kbd>Tab</kbd> അമർത്തി Save-ൽ എത്തി <kbd>Enter</kbd> അമർത്തുക.</li>
 </ol>
-<p>ഇനി മറ്റൊരു പ്രോഗ്രാം തുറന്ന്, text വേണ്ടിടത്ത് cursor വെച്ച്, <kbd>Control</kbd> <kbd>Alt</kbd> <kbd>Space</kbd> അമർത്തി, പേരിന്റെ കുറച്ച് അക്ഷരങ്ങൾ type ചെയ്ത് <kbd>Enter</kbd> അമർത്തുക. text അവിടെ paste ആകും.</p>
+<p>ഇനി മറ്റൊരു പ്രോഗ്രാം തുറന്ന്, text വേണ്ടിടത്ത് cursor വെച്ച്, <kbd>Control</kbd> <kbd>Alt</kbd> <kbd>P</kbd> അമർത്തി, പേരിന്റെ കുറച്ച് അക്ഷരങ്ങൾ type ചെയ്ത് <kbd>Enter</kbd> അമർത്തുക. text അവിടെ paste ആകും.</p>
 <p>എളുപ്പവഴി: ആദ്യം എന്തെങ്കിലും copy ചെയ്യുക, പിന്നെ ഏതു പ്രോഗ്രാമിൽ നിന്നും <kbd>Control</kbd> <kbd>Alt</kbd> <kbd>S</kbd> അമർത്തുക. form നിറച്ചു തന്നെ തുറക്കും. ഒരു പേര് type ചെയ്ത് സേവ് ചെയ്യുക.</p>
 </section>
 
@@ -4635,7 +4635,7 @@ function Get-GuideText {
 <tr><th scope="col">കീ</th><th scope="col">എന്ത് ചെയ്യും</th><th scope="col">എവിടെ</th></tr>
 </thead>
 <tbody>
-<tr><td><kbd>Control</kbd> <kbd>Alt</kbd> <kbd>Space</kbd></td><td>നിങ്ങളുടെ entries തുറക്കും</td><td>എവിടെയും</td></tr>
+<tr><td><kbd>Control</kbd> <kbd>Alt</kbd> <kbd>P</kbd></td><td>നിങ്ങളുടെ entries തുറക്കും</td><td>എവിടെയും</td></tr>
 <tr><td><kbd>Control</kbd> <kbd>Alt</kbd> <kbd>M</kbd></td><td>എല്ലാം ഉള്ള menu തുറക്കും</td><td>എവിടെയും</td></tr>
 <tr><td><kbd>Control</kbd> <kbd>Alt</kbd> <kbd>V</kbd></td><td>clipboard history</td><td>എവിടെയും</td></tr>
 <tr><td><kbd>Control</kbd> <kbd>Alt</kbd> <kbd>F</kbd></td><td>file കണ്ടെത്താൻ</td><td>എവിടെയും</td></tr>
@@ -4751,7 +4751,7 @@ function Get-GuideText {
 <h3 id="ml-trouble">എന്തെങ്കിലും ശരിയാകുന്നില്ലെങ്കിൽ</h3>
 <ul>
   <li><strong>ഒരു കീ അമർത്തിയിട്ട് ഒന്നും നടക്കുന്നില്ല.</strong> മറ്റൊരു പ്രോഗ്രാം ആ കീ ഉപയോഗിക്കുന്നുണ്ടാകാം. Quick Paste തുടങ്ങുമ്പോൾ അത് പറയും, കിട്ടാത്ത കീകൾ ഏതെന്ന് കാണിക്കും. window തുറന്നിരിക്കുമ്പോൾ എല്ലാം പ്രവർത്തിക്കും.</li>
-  <li><strong>paste ആകുന്നില്ല.</strong> വീണ്ടും <kbd>Control</kbd> <kbd>Alt</kbd> <kbd>Space</kbd> അമർത്തി വീണ്ടും <kbd>Enter</kbd> അമർത്തുക. നിങ്ങൾ paste ചെയ്യുന്ന പ്രോഗ്രാം administrator ആയി ഓടുകയാണെങ്കിൽ സാധാരണ പ്രോഗ്രാമിൽ നിന്നുള്ള paste Windows തടയും. അത് Windows-ന്റെ സ്വഭാവമാണ്, Quick Paste-ന്റെ കുറ്റമല്ല.</li>
+  <li><strong>paste ആകുന്നില്ല.</strong> വീണ്ടും <kbd>Control</kbd> <kbd>Alt</kbd> <kbd>P</kbd> അമർത്തി വീണ്ടും <kbd>Enter</kbd> അമർത്തുക. നിങ്ങൾ paste ചെയ്യുന്ന പ്രോഗ്രാം administrator ആയി ഓടുകയാണെങ്കിൽ സാധാരണ പ്രോഗ്രാമിൽ നിന്നുള്ള paste Windows തടയും. അത് Windows-ന്റെ സ്വഭാവമാണ്, Quick Paste-ന്റെ കുറ്റമല്ല.</li>
   <li><strong>ഒരു file attach ആകുന്നില്ല.</strong> <kbd>Control</kbd> <kbd>O</kbd> അമർത്തി file ശരിക്കും ഉണ്ടോ എന്ന് നോക്കുക. file ഇല്ല എന്ന് പറഞ്ഞാൽ <kbd>Control</kbd> <kbd>Shift</kbd> <kbd>E</kbd> അമർത്തി entry-യെ ആ file-ലേക്ക് വീണ്ടും ചൂണ്ടിക്കാണിക്കുക.</li>
   <li><strong>Windows "Windows protected your PC" എന്ന് പറയുന്നു.</strong> <kbd>Tab</kbd> അമർത്തി <em>More info</em>-ൽ എത്തുക, <kbd>Enter</kbd> അമർത്തുക, വീണ്ടും <kbd>Tab</kbd> അമർത്തി <em>Run anyway</em>-ൽ എത്തി <kbd>Enter</kbd> അമർത്തുക. ഒരിക്കൽ മാത്രം.</li>
   <li><strong>ഇത് ഒഴിവാക്കണം.</strong> <kbd>Control</kbd> <kbd>Shift</kbd> <kbd>Q</kbd> അമർത്തി അടയ്ക്കുക. പൂർണ്ണമായി ഒഴിവാക്കാൻ മുകളിൽ പറഞ്ഞ രണ്ടു folder-കളും delete ചെയ്യുക, Startup folder-ൽ നിന്ന് Quick Paste shortcut-ഉം ഒഴിവാക്കുക.</li>
@@ -4857,7 +4857,7 @@ function Get-ReadmeText {
     $lines += ''
     $lines += 'WHAT IT IS'
     $lines += '- Your entries: a number, a UPI ID, an address, or a file such as an Aadhaar PDF.'
-    $lines += '  Control Alt Space opens the list, type a few letters, Enter pastes it into'
+    $lines += '  Control Alt P opens the list, type a few letters, Enter pastes it into'
     $lines += '  whatever app you were in.'
     $lines += '- A clipboard history you can search, a file finder, recent files, a speaking'
     $lines += '  timer, a speaking calculator, a battery alarm, a startup manager, disk space.'
@@ -4865,13 +4865,13 @@ function Get-ReadmeText {
     $lines += ''
     $lines += 'HOW TO START'
     $lines += 'Once it is installed it runs in the background and starts with Windows by itself.'
-    $lines += 'There is nothing to click: press Control Alt Space for your entries, or Control Alt M'
+    $lines += 'There is nothing to click: press Control Alt P for your entries, or Control Alt M'
     $lines += 'for the menu.'
     $lines += 'To start it by hand, double-click QuickPaste.cmd in this folder.'
     $lines += 'To install or update it again, double-click Install-QuickPaste.cmd where you saved it.'
     $lines += ''
     $lines += 'YOUR FIRST ENTRY'
-    $lines += '1. Press Control Alt Space.'
+    $lines += '1. Press Control Alt P.'
     $lines += '2. Press Control Shift N.'
     $lines += '3. Type a name, for example: Aadhaar number'
     $lines += '4. Tab to Category and type one, for example: ID cards'
@@ -5014,7 +5014,7 @@ function Get-ReadmeText {
     $lines += 'IF SOMETHING IS WRONG'
     $lines += 'A hotkey does nothing: another program may already own it. Quick Paste says so'
     $lines += 'when it starts. The list still works while its window is open.'
-    $lines += 'Nothing pastes: press Control Alt Space again and press Enter again. If the app'
+    $lines += 'Nothing pastes: press Control Alt P again and press Enter again. If the app'
     $lines += 'runs as administrator, Windows blocks pastes from ordinary programs.'
     $lines += 'A file will not attach: press Control O to check it is really there. If the list'
     $lines += 'says "File is missing", press Control Shift E and point it at the file again.'
@@ -5092,7 +5092,7 @@ function Install-Self {
         else {
             $msg += "`r`n`r`n" + 'It is starting now, but Windows would not let it add itself to startup. Press Control Shift A inside the list to try again.'
         }
-        $msg += "`r`n`r`n" + 'Press Control Alt Space for your entries. Control Alt M for the menu.'
+        $msg += "`r`n`r`n" + 'Press Control Alt P for your entries. Control Alt M for the menu.'
         Show-Info 'Quick Paste' $msg
     }
     catch {
@@ -5104,7 +5104,7 @@ function Install-Self {
 # Start
 # ---------------------------------------------------------------------------
 $script:HotkeyTable = @(
-    @{ Id = 1; Vk = 0x20; Name = 'Control Alt Space'; Action = 'picker' },
+    @{ Id = 1; Vk = 0x50; Name = 'Control Alt P'; Action = 'picker' },
     @{ Id = 2; Vk = 0x53; Name = 'Control Alt S'; Action = 'saveclip' },
     @{ Id = 3; Vk = 0x4D; Name = 'Control Alt M'; Action = 'menu' },
     @{ Id = 4; Vk = 0x56; Name = 'Control Alt V'; Action = 'history' },
@@ -5177,7 +5177,7 @@ try {
         Show-Info 'Quick Paste' $msg
     }
     else {
-        Speak 'Quick Paste is ready. Control Alt Space for your entries. Control Alt M for the menu.'
+        Speak 'Quick Paste is ready. Control Alt P for your entries. Control Alt M for the menu.'
     }
 
     $script:Mode = 'entries'
